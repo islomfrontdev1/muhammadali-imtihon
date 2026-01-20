@@ -1,0 +1,74 @@
+.alo{
+    background-color: cadetblue; 
+    border: 5px solid red;
+    border-radius: 25px;
+    text-align: center;
+}
+.imtihon{
+    color: red;
+}
+.qator1{
+
+    color: green;
+}
+.sunnat{
+    color: green;
+    background-color: yellow;
+text-align: center;
+border-radius: 25px;
+}
+.rasm{
+    width: 650px;
+}
+.rasm1{
+    width: 800px;
+}
+iframe{
+    width: 1500px;
+    height: 700px;
+}
+.qator5{
+    color: ;
+}
+.sunnatnegrfan{
+   color: green;
+}
+button{
+color: black;
+width: 300px;
+height: 30px;
+background-color: turquoise;
+}
+.sunnat10{
+width: 450px;
+background-color: white;
+font-size: 25px;
+}
+table{
+    border-collapse: collapse;
+    width: 70%;
+}
+td,th{
+     border: 2px solid white;
+     color: white;
+}
+th{
+    background-color: green;
+}
+.sunnat13{
+    background-color: blue;
+
+}
+td{
+    background-color: red;
+}
+.sunnatnegr{
+    background-color: black;
+}
+.sunnat10{
+    background-color: red;
+    text-align: center;
+
+}
+
+
